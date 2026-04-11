@@ -3,38 +3,80 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Primer Sitio Web - GitHub Pages</title>
+    <title>Jose - Cybersecurity Engineering Student | UNICARIBE</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <h1>¡Bienvenido a Mi Sitio Web!</h1>
-        <p>Este sitio fue creado con HTML5 y CSS, y publicado con GitHub Pages.</p>
+        <div class="header-content">
+            <h1>Jose</h1>
+            <p class="title">Cybersecurity Engineering Student | UNICARIBE</p>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
     </header>
     
     <main>
-        <section class="intro">
-            <h2>¿Quién soy?</h2>
-            <p>Soy un desarrollador web en formación, aprendiendo a crear sitios web modernos y responsivos.</p>
+        <section id="about">
+            <h2>About</h2>
+            <p>I'm a Cybersecurity Engineering student at Universidad del Caribe (UNICARIBE) in the Dominican Republic, passionate about building secure systems and leveraging AI tools to solve complex problems. My focus is on cybersecurity fundamentals, Linux systems, and ethical hacking, with a vision to establish a cybersecurity-focused business serving Latin American markets. I'm driven by continuous learning through platforms like TryHackMe and OverTheWire, combining technical expertise with strategic thinking.</p>
         </section>
-        
-        <section class="projects">
-            <h2>Mis Proyectos</h2>
-            <ul>
-                <li>Proyecto 1: Introducción a HTML5</li>
-                <li>Proyecto 2: Estilos CSS</li>
-                <li>Proyecto 3: Diseño Responsivo</li>
-            </ul>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Personal Portfolio</h3>
+                    <p>A modern, responsive portfolio site showcasing my skills and projects. Built with pure HTML5 and CSS3, deployed on GitHub Pages with a cybersecurity-themed dark interface and cyan accents.</p>
+                    <div class="tech-tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">GitHub Pages</span>
+                    </div>
+                    <a href="https://github.com/patekphilippe01/intro-programacion-html5" class="project-link">View on GitHub →</a>
+                </div>
+
+                <div class="project-card">
+                    <h3>Cybersecurity Learning Lab</h3>
+                    <p>Hands-on cybersecurity practice focusing on Linux fundamentals and ethical hacking. Active participation in TryHackMe and OverTheWire challenges, building practical skills in penetration testing, network security, and system hardening.</p>
+                    <div class="tech-tags">
+                        <span class="tag">Linux CLI</span>
+                        <span class="tag">Ethical Hacking</span>
+                        <span class="tag">Network Security</span>
+                    </div>
+                    <a href="#" class="project-link">Learning Path →</a>
+                </div>
+            </div>
         </section>
-        
-        <section class="contact">
-            <h2>Contacto</h2>
-            <p>Puedes encontrarme en <a href="https://github.com/patekphilippe01" target="_blank">GitHub</a></p>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills-container">
+                <span class="skill-badge">Linux CLI</span>
+                <span class="skill-badge">HTML5 / CSS3</span>
+                <span class="skill-badge">GitHub</span>
+                <span class="skill-badge">Cybersecurity Fundamentals</span>
+                <span class="skill-badge">AI Prompt Engineering</span>
+                <span class="skill-badge">Node.js (Basic)</span>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Let's connect! Feel free to reach out via GitHub or LinkedIn. I'm always open to discussing cybersecurity, AI tools, and innovative solutions for Latin American markets.</p>
+            <div class="contact-links">
+                <a href="https://github.com/patekphilippe01" target="_blank">GitHub</a>
+                <a href="#" target="_blank">LinkedIn</a>
+            </div>
         </section>
     </main>
-    
+
     <footer>
-        <p>&copy; 2026 - Hecho con ❤️ usando GitHub Pages</p>
+        <p>&copy; 2026 Jose — Cybersecurity Engineer in Training</p>
     </footer>
 </body>
 </html>
